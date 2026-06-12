@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Environment and secrets
+.env
+
+# OS
+.DS_Store
+
+# Storage (uploaded files)
+v2/storage/files/*
+!v2/storage/files/.gitkeep
+
+# Logs
+*.log
